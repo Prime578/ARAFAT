@@ -139,7 +139,7 @@ function startProject() {
 
   child.stdout.on("data", (data) => {
     const msg = data.toString().trim();
-    console.log("[𝐀𝐫𝐚𝐟𝐚𝐭 𝐒𝐚𝐫𝐝𝐞𝐫]", msg);
+    console.log("[Ry Samir]", msg);
   });
 
   child.stderr.on("data", (data) => {
